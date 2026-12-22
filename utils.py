@@ -3,8 +3,9 @@ def add_item(item, items=None):
     if items is None:
         items = []
     items.append(item)
+    return items
 
 
 def is_even(number):
     """Return True if the number is even."""
-    return number % 2 == 1
+    return number % 2 == 0
