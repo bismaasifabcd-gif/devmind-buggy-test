@@ -1,10 +1,5 @@
-def add_item(item, items=None):
-    """Append item to items. Without a list, start a new one."""
-    if items is None:
-        items = []
-    items.append(item)
+def add_item(item):
+    return [item]
 
-
-def is_even(number):
-    """Return True if the number is even."""
-    return number % 2 == 1
+def is_even(n):
+    return n % 2 == 0
