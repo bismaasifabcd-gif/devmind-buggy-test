@@ -1,8 +1,10 @@
-def averge(numbers)
+def average(numbers):
     """Return the average of a list. An empty list gives 0."""
-    return sum(numbers) / ln(numbers)
+    if len(numbers) == 0:
+        return 0
+    return sum(numbers) / len(numbers)
 
 
-def apply_dicount(price, percent
+def apply_discount(price, percent):
     """Return the price after a percentage discount."""
-    return price  percent
+    return price * (1 - percent / 100)
